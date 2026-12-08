@@ -1,0 +1,39 @@
+[
+  {
+    "asset": "Execution OS v2 preflight (routing rule + regenerate_apply.py contract fixes)",
+    "domain": "AI/Vault",
+    "id": "AI-109",
+    "next_action": "First real Stage 1 decisions run through the v2 cutover (Sunday Ruling) to exercise the fixes against live rows",
+    "ruling": "RULING QUEUE",
+    "status": "UNKNOWN",
+    "type": "build"
+  },
+  {
+    "asset": "Gemini Batch Triage Runner - local schema-bound batch extraction script",
+    "domain": "AI/Vault",
+    "evidence": "First dated digest file written to ~/vault/inbox/ by the runner, plus its per-file failure list",
+    "id": "AI-110",
+    "next_action": "Check whether Cloud Billing is linked to the AI Studio project (hard prerequisite, blocks everything else)",
+    "ruling": "RULING QUEUE",
+    "status": "UNKNOWN",
+    "type": "build"
+  },
+  {
+    "asset": "Homebrew CLI toolkit adoption (just, pandoc, git-delta, yq/jq) as vault/build workflow upgrades",
+    "domain": "AI/Vault",
+    "id": "AI-111",
+    "next_action": "Wire a justfile for the highest-friction repeatable op first",
+    "ruling": "RULING QUEUE",
+    "status": "UNKNOWN",
+    "type": "decision"
+  },
+  {
+    "asset": "Provider routing layer revision - AI Studio as a distinct scoped entry",
+    "domain": "AI/Vault",
+    "id": "AI-115",
+    "next_action": "Apply the six row edits (replacement text in the eval doc, Part 4 / report section 07) - note: Muse has since recommended replacing the six edits with section 4",
+    "ruling": "RULING QUEUE",
+    "status": "UNKNOWN",
+    "type": "decision"
+  }
+]
